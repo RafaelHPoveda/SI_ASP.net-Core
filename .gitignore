@@ -1,0 +1,13 @@
+# Compilación
+bin/
+obj/
+
+# Visual Studio y Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Resultados de pruebas y publicación
+TestResults/
+publish/
